@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="120" viewBox="0 0 520 120">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="15" y="15" width="90" height="90" rx="22" fill="url(#g)"/>
+  <text x="60" y="78" font-family="system-ui,-apple-system,sans-serif" font-size="52" font-weight="800" fill="#fff" text-anchor="middle">R</text>
+  <text x="125" y="72" font-family="system-ui,-apple-system,sans-serif" font-size="42" font-weight="700" fill="#e2e8f0">routsy</text>
+  <text x="125" y="98" font-family="system-ui,-apple-system,sans-serif" font-size="14" fill="#94a3b8">Advanced PHP Framework · Zero Dependencies</text>
+</svg>
